@@ -1,0 +1,106 @@
+body {
+  margin: 0;
+  font-family: "Arial Black", sans-serif;
+  background: #111;
+  color: #fff;
+  text-align: center;
+}
+
+header {
+  background: #000;
+  padding: 20px;
+  font-size: 2em;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  border-bottom: 3px solid crimson;
+}
+
+.hero {
+  background: url("https://upload.wikimedia.org/wikipedia/en/5/56/Real_Madrid_CF.svg")
+    no-repeat center;
+  background-size: 200px;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-size: 3em;
+  margin-bottom: 10px;
+  text-shadow: 8px 7px 7px black;
+}
+
+.missions,
+.players {
+  padding: 40px 20px;
+}
+
+h2 {
+  font-size: 2em;
+  margin-bottom: 20px;
+  color: crimson;
+  text-transform: uppercase;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+.missions li {
+  margin: 15px 0;
+  background: #222;
+  padding: 15px;
+  border: 2px solid crimson;
+  border-radius: 10px;
+  font-size: 1.2em;
+  transition: background 0.3s;
+}
+
+.missions li:hover {
+  background: crimson;
+  color: black;
+  cursor: pointer;
+}
+
+.player-card {
+  display: inline-block;
+  width: 200px;
+  margin: 15px;
+  background: #222;
+  padding: 15px;
+  border-radius: 12px;
+  border: 2px solid crimson;
+  transition: transform 0.3s;
+}
+
+.player-card:hover {
+  transform: scale(1.05);
+  background: crimson;
+  color: black;
+}
+
+.player-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+footer {
+  background: #000;
+  padding: 15px;
+  margin-top: 40px;
+  font-size: 0.9em;
+  color: #aaa;
+}
+
+/* Music button */
+.music-btn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: crimson;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 8px;
+}
